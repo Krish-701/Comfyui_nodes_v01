@@ -1,0 +1,650 @@
+{
+  "id": "da066e7f-380f-4077-a47f-18cc5921fb07",
+  "revision": 0,
+  "last_node_id": 27,
+  "last_link_id": 18,
+  "nodes": [
+    {
+      "id": 15,
+      "type": "Griptape Create: Agent from Config",
+      "pos": [
+        -4740.317726181007,
+        2364.2764925674473
+      ],
+      "size": [
+        274.960546875,
+        78
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "config",
+          "shape": 7,
+          "type": "CONFIG",
+          "link": 8
+        },
+        {
+          "name": "key_value_replacement",
+          "shape": 7,
+          "type": "DICT",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AGENT",
+          "type": "AGENT",
+          "links": [
+            9
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-griptape",
+        "ver": "2.2.17",
+        "Node name for S&R": "Griptape Create: Agent from Config"
+      },
+      "widgets_values": [
+        3
+      ]
+    },
+    {
+      "id": 3,
+      "type": "Griptape Agent Config: Ollama Drivers",
+      "pos": [
+        -5189.920178565691,
+        2358.8783414767636
+      ],
+      "size": [
+        352.843359375,
+        428
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CONFIG",
+          "type": "CONFIG",
+          "links": [
+            8
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-griptape",
+        "ver": "2.2.17",
+        "Node name for S&R": "Griptape Agent Config: Ollama Drivers"
+      },
+      "widgets_values": [
+        "http://127.0.0.1",
+        "11434",
+        "Prompt Driver",
+        "qwen3-vl:4b",
+        2,
+        0.1,
+        907,
+        "randomize",
+        true,
+        -1,
+        0.1,
+        40,
+        240,
+        "Embedding Driver",
+        "",
+        null
+      ]
+    },
+    {
+      "id": 14,
+      "type": "Griptape Create: Agent",
+      "pos": [
+        -4407.963403925432,
+        2314.1135114430635
+      ],
+      "size": [
+        400,
+        212
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "agent",
+          "shape": 7,
+          "type": "AGENT",
+          "link": 9
+        },
+        {
+          "name": "config",
+          "shape": 7,
+          "type": "CONFIG",
+          "link": null
+        },
+        {
+          "name": "tools",
+          "shape": 7,
+          "type": "TOOL_LIST",
+          "link": null
+        },
+        {
+          "name": "rulesets",
+          "shape": 7,
+          "type": "RULESET",
+          "link": null
+        },
+        {
+          "name": "input_string",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "key_value_replacement",
+          "shape": 7,
+          "type": "DICT",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "OUTPUT",
+          "type": "STRING",
+          "links": [
+            10
+          ]
+        },
+        {
+          "name": "AGENT",
+          "type": "AGENT",
+          "links": [
+            11
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-griptape",
+        "ver": "2.2.17",
+        "Node name for S&R": "Griptape Create: Agent"
+      },
+      "widgets_values": [
+        "hi my name is Radhakrishnan",
+        3
+      ]
+    },
+    {
+      "id": 11,
+      "type": "Display Any (rgthree)",
+      "pos": [
+        -3892.453339810541,
+        2258.8201373126994
+      ],
+      "size": [
+        416.63701800226033,
+        360.17449315536896
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "name": "source",
+          "type": "*",
+          "link": 10
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "1.0.2512112053",
+        "Node name for S&R": "Display Any (rgthree)"
+      },
+      "widgets_values": [
+        "Hello, Radhakrishnan! It's great to meet you. How can I assist you today? 😊 Let me know if you have any questions or need help with anything specific."
+      ]
+    },
+    {
+      "id": 20,
+      "type": "Griptape Create: Agent",
+      "pos": [
+        -3885.900592846444,
+        2681.5763543592902
+      ],
+      "size": [
+        400,
+        212
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "agent",
+          "shape": 7,
+          "type": "AGENT",
+          "link": 11
+        },
+        {
+          "name": "config",
+          "shape": 7,
+          "type": "CONFIG",
+          "link": null
+        },
+        {
+          "name": "tools",
+          "shape": 7,
+          "type": "TOOL_LIST",
+          "link": null
+        },
+        {
+          "name": "rulesets",
+          "shape": 7,
+          "type": "RULESET",
+          "link": null
+        },
+        {
+          "name": "input_string",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "key_value_replacement",
+          "shape": 7,
+          "type": "DICT",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "OUTPUT",
+          "type": "STRING",
+          "links": [
+            12
+          ]
+        },
+        {
+          "name": "AGENT",
+          "type": "AGENT",
+          "links": [
+            15
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-griptape",
+        "ver": "2.2.17",
+        "Node name for S&R": "Griptape Create: Agent"
+      },
+      "widgets_values": [
+        "what is my name ",
+        3
+      ]
+    },
+    {
+      "id": 23,
+      "type": "Griptape Run: Image Description",
+      "pos": [
+        -3251.5376138778056,
+        2919.124459496579
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 13
+        },
+        {
+          "name": "input_string",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "agent",
+          "shape": 7,
+          "type": "AGENT",
+          "link": 15
+        },
+        {
+          "name": "key_value_replacement",
+          "shape": 7,
+          "type": "DICT",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "OUTPUT",
+          "type": "STRING",
+          "links": [
+            16
+          ]
+        },
+        {
+          "name": "AGENT",
+          "type": "AGENT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-griptape",
+        "ver": "2.2.17",
+        "Node name for S&R": "Griptape Run: Image Description"
+      },
+      "widgets_values": [
+        "this is me. How am I looking\n"
+      ]
+    },
+    {
+      "id": 22,
+      "type": "Display Any (rgthree)",
+      "pos": [
+        -3260.4239057425348,
+        2534.5440966647902
+      ],
+      "size": [
+        386.2083793044693,
+        289.6296796340075
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "name": "source",
+          "type": "*",
+          "link": 12
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "1.0.2512112053",
+        "Node name for S&R": "Display Any (rgthree)"
+      },
+      "widgets_values": [
+        "Your name is **Radhakrishnan**! 😊  \nI remember it clearly—thanks for introducing yourself. How can I assist you today? Feel free to ask anything! 🌟"
+      ]
+    },
+    {
+      "id": 24,
+      "type": "LoadImage",
+      "pos": [
+        -3877.4227978021513,
+        3017.341010016971
+      ],
+      "size": [
+        282.798828125,
+        314
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            13,
+            17
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.9.2",
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "Same_man_in_202602241449 (1).jpeg",
+        "image"
+      ]
+    },
+    {
+      "id": 25,
+      "type": "Display Any (rgthree)",
+      "pos": [
+        -2611.979970674711,
+        2863.3331516076196
+      ],
+      "size": [
+        489.32486991625854,
+        363.9342096336791
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "name": "source",
+          "type": "*",
+          "link": 16
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "1.0.2512112053",
+        "Node name for S&R": "Display Any (rgthree)"
+      },
+      "widgets_values": [
+        "Hey Radhakrishnan! 🌟 The photo looks **super polished and stylish**—here’s why:  \n\n- **Outfit**: That cream knit sweater + gray joggers + blue socks is a *clean, modern* combo. Neutral tones keep it versatile, and the blue socks add a subtle pop of color without overwhelming the look.  \n- **Pose & Energy**: Standing straight with relaxed hands? **Chef’s kiss**—it feels confident, natural, and effortless. No awkwardness here!  \n- **Lighting & Background**: The soft, even lighting makes your features (and the outfit!) look fresh, and the plain white backdrop keeps the focus *all on you*.  \n\nIf you want to tweak it: Maybe try a tiny smile or shift your stance slightly to show more of the sweater’s texture? But honestly? **You’re looking amazing**—this is a *great* casual look for anything from a coffee run to a chill hangout. 😎  \n\nP.S. If you ever want help with outfit ideas or photo tips, just say the word! 💫"
+      ]
+    },
+    {
+      "id": 27,
+      "type": "Display Any (rgthree)",
+      "pos": [
+        -2769.4811451989217,
+        3296.3491168959195
+      ],
+      "size": [
+        489.32486991625854,
+        363.9342096336791
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "name": "source",
+          "type": "*",
+          "link": 18
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "1.0.2512112053",
+        "Node name for S&R": "Display Any (rgthree)"
+      },
+      "widgets_values": [
+        "Hey Radhakrishnan! 🌟 The photo looks **super polished and stylish**—here’s why:  \n\n- **Outfit**: That cream knit sweater + gray joggers + blue socks is a *clean, modern* combo. Neutral tones keep it versatile, and the blue socks add a subtle pop of color without overwhelming the look.  \n- **Pose & Energy**: Standing straight with relaxed hands? **Chef’s kiss**—it feels confident, natural, and effortless. No awkwardness here!  \n- **Lighting & Background**: The soft, even lighting makes your features (and the outfit!) look fresh, and the plain white backdrop keeps the focus *all on you*.  \n\nIf you want to tweak it: Maybe try a tiny smile or shift your stance slightly to show more of the sweater’s texture? But honestly? **You’re looking amazing**—this is a *great* casual look for anything from a coffee run to a chill hangout. 😎  \n\nP.S. If you ever want help with outfit ideas or photo tips, just say the word! 💫"
+      ]
+    },
+    {
+      "id": 26,
+      "type": "Griptape Run: Parallel Image Description",
+      "pos": [
+        -3341.5380612596146,
+        3243.4696885763233
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 17
+        },
+        {
+          "name": "input_string",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "agent",
+          "shape": 7,
+          "type": "AGENT",
+          "link": null
+        },
+        {
+          "name": "key_value_replacement",
+          "shape": 7,
+          "type": "DICT",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "OUTPUT",
+          "type": "STRING",
+          "links": [
+            18
+          ]
+        },
+        {
+          "name": "AGENT",
+          "type": "AGENT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-griptape",
+        "ver": "2.2.17",
+        "Node name for S&R": "Griptape Run: Parallel Image Description"
+      },
+      "widgets_values": [
+        "Describe the "
+      ]
+    }
+  ],
+  "links": [
+    [
+      8,
+      3,
+      0,
+      15,
+      0,
+      "CONFIG"
+    ],
+    [
+      9,
+      15,
+      0,
+      14,
+      0,
+      "AGENT"
+    ],
+    [
+      10,
+      14,
+      0,
+      11,
+      0,
+      "STRING"
+    ],
+    [
+      11,
+      14,
+      1,
+      20,
+      0,
+      "AGENT"
+    ],
+    [
+      12,
+      20,
+      0,
+      22,
+      0,
+      "STRING"
+    ],
+    [
+      13,
+      24,
+      0,
+      23,
+      0,
+      "IMAGE"
+    ],
+    [
+      15,
+      20,
+      1,
+      23,
+      2,
+      "AGENT"
+    ],
+    [
+      16,
+      23,
+      0,
+      25,
+      0,
+      "STRING"
+    ],
+    [
+      17,
+      24,
+      0,
+      26,
+      0,
+      "IMAGE"
+    ],
+    [
+      18,
+      26,
+      0,
+      27,
+      0,
+      "STRING"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "workflowRendererVersion": "LG",
+    "ds": {
+      "scale": 0.6594483539592626,
+      "offset": [
+        5515.384911995992,
+        -2580.8955092236906
+      ]
+    },
+    "frontendVersion": "1.36.14",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}
